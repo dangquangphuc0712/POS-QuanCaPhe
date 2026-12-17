@@ -36,8 +36,9 @@
             lblSubtitle = new Label();
             txtUsername = new TextBox();
             textBox2 = new TextBox();
-            label1 = new Label();
             button1 = new Button();
+            chkRemember = new CheckBox();
+            lblForgotPassword = new Label();
             pnlBrand.SuspendLayout();
             pnlLogin.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picBrandBackground).BeginInit();
@@ -54,13 +55,15 @@
             // 
             // pnlLogin
             // 
+            pnlLogin.Controls.Add(lblForgotPassword);
+            pnlLogin.Controls.Add(chkRemember);
             pnlLogin.Controls.Add(button1);
-            pnlLogin.Controls.Add(label1);
             pnlLogin.Controls.Add(textBox2);
             pnlLogin.Controls.Add(txtUsername);
             pnlLogin.Controls.Add(lblSubtitle);
             pnlLogin.Controls.Add(lblTitle);
-            pnlLogin.Font = new Font("Georgia", 10.8F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            pnlLogin.Cursor = Cursors.Hand;
+            pnlLogin.Font = new Font("Georgia", 7.8F, FontStyle.Italic, GraphicsUnit.Point, 0);
             pnlLogin.ForeColor = Color.FromArgb(75, 48, 37);
             pnlLogin.Location = new Point(491, 0);
             pnlLogin.Name = "pnlLogin";
@@ -117,23 +120,37 @@
             textBox2.Text = "🔒 Password";
             textBox2.TextChanged += textBox2_TextChanged;
             // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(98, 261);
-            label1.Name = "label1";
-            label1.Size = new Size(56, 21);
-            label1.TabIndex = 4;
-            label1.Text = "label1";
-            // 
             // button1
             // 
-            button1.Location = new Point(98, 304);
+            button1.BackColor = Color.FromArgb(89, 53, 31);
+            button1.FlatStyle = FlatStyle.Flat;
+            button1.ForeColor = Color.White;
+            button1.Location = new Point(98, 313);
             button1.Name = "button1";
-            button1.Size = new Size(330, 30);
+            button1.Size = new Size(330, 41);
             button1.TabIndex = 5;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
+            button1.Text = "Login";
+            button1.UseVisualStyleBackColor = false;
+            button1.Click += button1_Click;
+            // 
+            // chkRemember
+            // 
+            chkRemember.AutoSize = true;
+            chkRemember.Location = new Point(98, 251);
+            chkRemember.Name = "chkRemember";
+            chkRemember.Size = new Size(119, 20);
+            chkRemember.TabIndex = 6;
+            chkRemember.Text = "Remember me";
+            chkRemember.UseVisualStyleBackColor = true;
+            // 
+            // lblForgotPassword
+            // 
+            lblForgotPassword.AutoSize = true;
+            lblForgotPassword.Location = new Point(98, 285);
+            lblForgotPassword.Name = "lblForgotPassword";
+            lblForgotPassword.Size = new Size(121, 16);
+            lblForgotPassword.TabIndex = 7;
+            lblForgotPassword.Text = "Forgot Password?";
             // 
             // FrmLogin
             // 
@@ -165,6 +182,7 @@
         private TextBox textBox2;
         private TextBox txtUsername;
         private Button button1;
-        private Label label1;
+        private Label lblForgotPassword;
+        private CheckBox chkRemember;
     }
 }
