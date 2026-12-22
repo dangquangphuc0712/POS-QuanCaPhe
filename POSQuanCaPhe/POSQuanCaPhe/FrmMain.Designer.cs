@@ -63,7 +63,7 @@
             Controls.Add(pnlSidebar);
             Name = "FrmMain";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Quản Lý Quán Cà Phê";
+            Text = "S";
             WindowState = FormWindowState.Maximized;
             pnlSidebar.ResumeLayout(false);
             pnlSidebar.PerformLayout();
