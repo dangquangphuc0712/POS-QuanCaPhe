@@ -40,10 +40,8 @@
             lblAdmin = new Label();
             lblTieuDe = new Label();
             pnlContent = new Panel();
-            button1 = new Button();
             pnlMenu.SuspendLayout();
             pnlTop.SuspendLayout();
-            pnlContent.SuspendLayout();
             SuspendLayout();
             // 
             // pnlMenu
@@ -236,21 +234,11 @@
             // pnlContent
             // 
             pnlContent.BackColor = Color.FromArgb(245, 240, 235);
-            pnlContent.Controls.Add(button1);
             pnlContent.Dock = DockStyle.Fill;
             pnlContent.Location = new Point(208, 60);
             pnlContent.Name = "pnlContent";
             pnlContent.Size = new Size(815, 468);
             pnlContent.TabIndex = 2;
-            // 
-            // button1
-            // 
-            button1.Location = new Point(319, 186);
-            button1.Name = "button1";
-            button1.Size = new Size(101, 53);
-            button1.TabIndex = 0;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
             // 
             // FrmMain
             // 
@@ -263,13 +251,12 @@
             Controls.Add(pnlMenu);
             Name = "FrmMain";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "S";
+            Text = "Quản Lý Quán Cafe";
             WindowState = FormWindowState.Maximized;
             pnlMenu.ResumeLayout(false);
             pnlMenu.PerformLayout();
             pnlTop.ResumeLayout(false);
             pnlTop.PerformLayout();
-            pnlContent.ResumeLayout(false);
             ResumeLayout(false);
         }
 
@@ -287,6 +274,5 @@
         private Button btnDangXuat;
         private Button btnNhanVien;
         private Button btnBaoCao;
-        private Button button1;
     }
 }
