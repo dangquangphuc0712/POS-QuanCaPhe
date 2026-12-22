@@ -263,7 +263,7 @@
             Controls.Add(pnlMenu);
             Name = "FrmMain";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Quản Lý Quán Cà Phê";
+            Text = "S";
             WindowState = FormWindowState.Maximized;
             pnlMenu.ResumeLayout(false);
             pnlMenu.PerformLayout();
